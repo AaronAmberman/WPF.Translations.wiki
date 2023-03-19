@@ -16,3 +16,18 @@ A place holder for active translation object so that if may be easily referenced
 
 ## Translation
 ***The magic class of the API***. The core idea here is that this object is a [DynamicObject](https://learn.microsoft.com/en-us/dotnet/api/system.dynamic.dynamicobject?view=net-7.0) so that it can have dynamic properties set on it. This is how I build the generic translation object that could have any key. 
+
+### NotifyPropertyChanged
+Even though the Translation object is dynamic it implements INotifyPropertyChanged to be able to broadcast changes made. This allows it to update the UI.
+
+### TranslationDataProvider
+This property holds an object that reads the translation data source and formulates the collection of key value pairs that make up translations.
+
+## ITranslationDataProvider
+Describes an object that is responsible for interpreting data from a data source. The object will be tasked with building a key value pair collection that will make up translations. Interface provided for non-standard data sources.
+
+## ResourceDictionaryTranslationDataProvider
+This type allows translations to be read from a XAML ResourceDictionary.
+
+## ResxResourceFileTranslationDataProvider
+This type allows translations to be read from a RESX resource file.
