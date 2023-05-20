@@ -28,6 +28,3 @@ Describes an object that is responsible for interpreting data from a data source
 
 ## ResourceDictionaryTranslationDataProvider
 This type allows translations to be read from a XAML ResourceDictionary.
-
-## ResxResourceFileTranslationDataProvider
-This type allows translations to be read from a RESX resource file.
